@@ -2,13 +2,31 @@
 
 Clean, zero-`.jar` **FongMi 影视 / TVBox** configuration tuned for Australia, containing only verified HTTPS MacCMS (`type: 1`) VOD sources and an Australian-reachable Hong Kong / Mandarin Live TV playlist.
 
-## Config URL (paste into FongMi → Settings → VOD/Config URL)
+## Config URLs
+
+### FongMi 影视 (Android / Fire TV)
+
+Paste into **FongMi → Settings → VOD/Config URL**:
 
 ```text
 https://raw.githubusercontent.com/ryan-fung/tvbox-au/main/tvbox.json
 ```
 
-Yes — GitHub repositories must be **public** for `raw.githubusercontent.com` to be fetched directly by FongMi on Fire TV without a token.
+### ZyPlayer / `zyfun` (Windows / macOS / Linux)
+
+Download **`zyfun-win-3.4.7-x64-setup.exe`** (or the latest release) from [`Hiram-Wong/zyfun` Releases](https://github.com/Hiram-Wong/zyfun/releases).
+
+Paste into **`zyfun` → Settings → Data Mange → Data Import → Complete** *(choose **Override** on a fresh install)*:
+
+```text
+https://raw.githubusercontent.com/ryan-fung/tvbox-au/main/zyplayer.json
+```
+
+*(Built directly against `zyfun` v3.4.7's `contentToStandard` schema: uses `site` / `iptv` / `setting` with valid UUIDv4 IDs, sets UI language to `en-US`, and pins `Feifan (Primary)` and `HK & CN Live TV` as defaults.)*
+
+Alternatively, `zyfun` can also import `tvbox.json` directly via **Settings → Data Mange → Data Import → Simple → Tvbox**.
+
+Yes — GitHub repositories must be **public** for `raw.githubusercontent.com` to be fetched directly without a token.
 
 ### English UI Labels
 

@@ -1,0 +1,100 @@
+{
+  "setting": {
+    "lang": "en-US",
+    "defaultSite": "a43a711d-9d1f-41c0-8bde-11bd50f2298a",
+    "defaultIptv": "a9ac3e25-478f-43c5-a657-b23a1fa1c055"
+  },
+  "site": [
+    {
+      "id": "a43a711d-9d1f-41c0-8bde-11bd50f2298a",
+      "key": "ffzy",
+      "name": "Feifan (Primary)",
+      "type": 1,
+      "api": "https://ffzy1.tv/api.php/provide/vod/",
+      "playUrl": "",
+      "group": "AU",
+      "search": true,
+      "categories": "香港剧,韩国剧,国产剧,台湾剧,日本剧,欧美剧,海外剧,泰国剧,动作片,喜剧片,爱情片,剧情片,科幻片,恐怖片,战争片,记录片,港台综艺,大陆综艺,日韩综艺,欧美综艺,国产动漫,日韩动漫,欧美动漫,港台动漫,海外动漫",
+      "ext": "",
+      "isActive": true
+    },
+    {
+      "id": "fe08acd5-3962-4110-b575-cf75ce44ef7b",
+      "key": "bfzy",
+      "name": "Baofeng",
+      "type": 1,
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "playUrl": "",
+      "group": "AU",
+      "search": true,
+      "categories": "香港剧,韩国剧,国产剧,台湾剧,日本剧,欧美剧,海外剧,泰国剧,动作片,喜剧片,爱情片,剧情片,科幻片,恐怖片,战争片,纪录片,港台综艺,大陆综艺,日韩综艺,欧美综艺,国产动漫,日韩动漫,欧美动漫,港台动漫,海外动漫",
+      "ext": "",
+      "isActive": true
+    },
+    {
+      "id": "5b25d40d-e59e-4902-8a78-4374d3ecc8f6",
+      "key": "dyttzy",
+      "name": "DYTT",
+      "type": 1,
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
+      "playUrl": "",
+      "group": "AU",
+      "search": true,
+      "categories": "香港剧,韩国剧,国产剧,台湾剧,日本剧,欧美剧,海外剧,泰国剧,动作片,喜剧片,爱情片,剧情片,科幻片,恐怖片,战争片,记录片,港台综艺,大陆综艺,日韩综艺,欧美综艺,国产动漫,日韩动漫,欧美动漫,港台动漫,海外动漫,动画片",
+      "ext": "",
+      "isActive": true
+    },
+    {
+      "id": "105ac44f-2a7e-4930-86f8-dc408907df75",
+      "key": "taopian",
+      "name": "Taopian",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "playUrl": "",
+      "group": "AU",
+      "search": true,
+      "categories": "电视剧/香港剧,电视剧/韩国剧,电视剧/国产剧,电视剧/台湾剧,电视剧/日本剧,电视剧/欧美剧,电视剧/海外剧,电视剧/泰国剧,电影/剧情片,电影/动作片,电影/喜剧片,电影/爱情片,电影/悬疑片,电影/科幻片,电影/奇幻片,电影/冒险片,电影/惊悚片,电影/恐怖片,电影/战争片,电影/动画片,电影/纪录片,综艺/港台综艺,综艺/大陆综艺,综艺/日韩综艺,综艺/欧美综艺,综艺/海外综艺,动漫/国产动漫,动漫/日本动漫,动漫/欧美动漫,动漫/海外动漫",
+      "ext": "",
+      "isActive": true
+    },
+    {
+      "id": "4c40106a-5351-4658-8a8f-a9ac91362544",
+      "key": "suoni",
+      "name": "Suoni (4K & Classics)",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "playUrl": "",
+      "group": "AU",
+      "search": true,
+      "categories": "港剧,韩剧,国产剧,台剧,日剧,欧美剧,海外剧,泰剧,4K电影,动作片,喜剧片,爱情片,剧情片,科幻片,恐怖片,战争片,纪录片,邵氏电影,港台综艺,大陆综艺,日韩综艺,欧美综艺,国产动漫,日韩动漫,欧美动漫,港台动漫,海外动漫,动画片",
+      "ext": "",
+      "isActive": true
+    },
+    {
+      "id": "e472574b-87d4-4ad8-8529-177ea25e0d08",
+      "key": "hongniu",
+      "name": "Hongniu (Backup)",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "playUrl": "",
+      "group": "AU",
+      "search": true,
+      "categories": "港澳剧,韩剧,国产剧,台湾剧,日剧,欧美剧,泰剧,动作片,喜剧片,爱情片,剧情片,科幻片,恐怖片,战争片,纪录片,港台综艺,大陆综艺,日韩综艺,欧美综艺,中国动漫,日本动漫,欧美动漫,动漫电影",
+      "ext": "",
+      "isActive": true
+    }
+  ],
+  "iptv": [
+    {
+      "id": "a9ac3e25-478f-43c5-a657-b23a1fa1c055",
+      "key": "hk-cn-live-au",
+      "name": "HK & CN Live TV",
+      "type": 1,
+      "api": "https://iptv.gaoops.top/sanwang/live.m3u",
+      "epg": "",
+      "logo": "",
+      "headers": {},
+      "isActive": true
+    }
+  ]
+}
